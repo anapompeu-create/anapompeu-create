@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá! Eu sou a Ana Beatriz 👋
 
-<!--
-**anapompeu-create/anapompeu-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante do curso técnico de Informática no IFMA.
 
-Here are some ideas to get you started:
+💻 Desenvolvedora Front-end em formação, interessada em tecnologia e desenvolvimento web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+Estou desenvolvendo minhas habilidades na área de programação e criando projetos para colocar meus conhecimentos em prática.
+
+Atualmente, estudo e trabalho com:
+
+- HTML
+- CSS
+- JavaScript
+- Git e GitHub
+
+## Meus projetos
+
+- [Meu Portfólio](https://anapompeu-create.github.io/meu-portfolio/)
+- [Formulário de Inscrição — Programa Trilhas](https://github.com/anapompeu-create/desafio-2-trilhas)
+- [Lista de Compras](https://github.com/anapompeu-create/lista-de-compras)
+
+  ## Onde me encontrar
+
+- GitHub: [@anapompeu-create](https://github.com/anapompeu-create)
+- Portfólio: [Acessar meu portfólio](https://anapompeu-create.github.io/meu-portfolio/)
+
+✨ Sempre aprendendo e buscando novos desafios na tecnologia!
